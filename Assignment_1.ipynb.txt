@@ -1,0 +1,56 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "id": "cPPyj0SIG8CN"
+      },
+      "outputs": [],
+      "source": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#what is the python ?"
+      ],
+      "metadata": {
+        "id": "mENC1Oy2HGuu"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "python os a programming language"
+      ],
+      "metadata": {
+        "id": "gLFt7K4lHbNE"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#print(hello )"
+      ],
+      "metadata": {
+        "id": "jex2emwrHiXg"
+      },
+      "execution_count": 1,
+      "outputs": []
+    }
+  ]
+}
